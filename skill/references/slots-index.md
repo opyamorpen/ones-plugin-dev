@@ -1,0 +1,115 @@
+# Slots Index
+
+104 pages under `/zh-CN/docs/abilities/slot/`.
+
+## global
+- 全局插槽: `/zh-CN/docs/abilities/slot/global/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/
+- 顶栏公告插槽: `/zh-CN/docs/abilities/slot/global/banner/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/banner/
+- 空白页插槽: `/zh-CN/docs/abilities/slot/global/blank/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/blank/
+- 全局错误码插槽: `/zh-CN/docs/abilities/slot/global/error-code/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/error-code/
+- 全局弹窗插槽: `/zh-CN/docs/abilities/slot/global/global-modal-upload/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/global-modal-upload/
+- 系统顶栏操作按钮插槽: `/zh-CN/docs/abilities/slot/global/layout-header-action/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/layout-header-action/
+- 系统侧边栏插槽: `/zh-CN/docs/abilities/slot/global/layout-sider/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/layout-sider/
+- 进度管理器插槽: `/zh-CN/docs/abilities/slot/global/progress-detail/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/progress-detail/
+- Trigger 插槽: `/zh-CN/docs/abilities/slot/global/trigger/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/trigger/
+- 触发列表: `/zh-CN/docs/abilities/slot/global/trigger/list/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/global/trigger/list/
+
+## module
+- 模块插槽: `/zh-CN/docs/abilities/slot/module/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/
+- 工单门户: `/zh-CN/docs/abilities/slot/module/desk-home/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/desk-home/
+- 登录: `/zh-CN/docs/abilities/slot/module/login/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/login/
+- 我的工作台: `/zh-CN/docs/abilities/slot/module/my-work/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/my-work/
+- 仪表盘: `/zh-CN/docs/abilities/slot/module/my-work/dashboards/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/my-work/dashboards/
+- 自定义卡片: `/zh-CN/docs/abilities/slot/module/my-work/dashboards/custom-card/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/my-work/dashboards/custom-card/
+- 筛选器: `/zh-CN/docs/abilities/slot/module/my-work/filters/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/my-work/filters/
+- ONES Performance: `/zh-CN/docs/abilities/slot/module/performance/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/performance/
+- 仪表盘详情: `/zh-CN/docs/abilities/slot/module/performance/dashboard-detail/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/performance/dashboard-detail/
+- ONES Project: `/zh-CN/docs/abilities/slot/module/project/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/
+- 工作项详情: `/zh-CN/docs/abilities/slot/module/project/issue/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/issue/
+- 成员: `/zh-CN/docs/abilities/slot/module/project/member/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/member/
+- 概览: `/zh-CN/docs/abilities/slot/module/project/overview/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/overview/
+- 自定义卡片: `/zh-CN/docs/abilities/slot/module/project/overview/custom-card/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/overview/custom-card/
+- 项目计划: `/zh-CN/docs/abilities/slot/module/project/plan/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/plan/
+- ONES TestCase: `/zh-CN/docs/abilities/slot/module/testcase/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/
+- 导入用例: `/zh-CN/docs/abilities/slot/module/testcase/library-import-case/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/library-import-case/
+- 用例: `/zh-CN/docs/abilities/slot/module/testcase/library-test-cases/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/library-test-cases/
+- 测试计划: `/zh-CN/docs/abilities/slot/module/testcase/plan/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/plan/
+- 需求跟踪: `/zh-CN/docs/abilities/slot/module/testcase/plan/component/demand/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/plan/component/demand/
+- 测试报告: `/zh-CN/docs/abilities/slot/module/testcase/report/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/report/
+- ONES Wiki: `/zh-CN/docs/abilities/slot/module/wiki/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/module/wiki/
+
+## navigation
+- 导航系统插槽: `/zh-CN/docs/abilities/slot/navigation/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/
+- 个人中心: `/zh-CN/docs/abilities/slot/navigation/account/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/account/
+- 仪表盘: `/zh-CN/docs/abilities/slot/navigation/account/dashboard/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/account/dashboard/
+- 个人信息: `/zh-CN/docs/abilities/slot/navigation/account/personal/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/account/personal/
+- 侧边栏菜单: `/zh-CN/docs/abilities/slot/navigation/app/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/app/
+- 配置中心: `/zh-CN/docs/abilities/slot/navigation/configuration/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/
+- 账号与成员: `/zh-CN/docs/abilities/slot/navigation/configuration/account/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/account/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/account/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/account/default/
+- 流程自动化配置: `/zh-CN/docs/abilities/slot/navigation/configuration/automation/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/automation/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/automation/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/automation/default/
+- 代码集成配置: `/zh-CN/docs/abilities/slot/navigation/configuration/code-integration/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/code-integration/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/code-integration/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/code-integration/default/
+- 代码仓库关联: `/zh-CN/docs/abilities/slot/navigation/configuration/code-integration/default/code-repository/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/code-integration/default/code-repository/
+- 迁移数据: `/zh-CN/docs/abilities/slot/navigation/configuration/import-data/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/import-data/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/import-data/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/import-data/default/
+- 效能管理配置: `/zh-CN/docs/abilities/slot/navigation/configuration/performance/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/performance/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/performance/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/performance/default/
+- 流水线集成配置: `/zh-CN/docs/abilities/slot/navigation/configuration/pipeline/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/pipeline/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/pipeline/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/pipeline/default/
+- 项目集管理配置: `/zh-CN/docs/abilities/slot/navigation/configuration/plan/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/plan/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/plan/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/plan/default/
+- 项目管理配置: `/zh-CN/docs/abilities/slot/navigation/configuration/project/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/
+- 全局配置方案: `/zh-CN/docs/abilities/slot/navigation/configuration/project/global-configuration/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/global-configuration/
+- 工作项: `/zh-CN/docs/abilities/slot/navigation/configuration/project/issue/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/issue/
+- 权限: `/zh-CN/docs/abilities/slot/navigation/configuration/project/permission/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/permission/
+- 产品: `/zh-CN/docs/abilities/slot/navigation/configuration/project/product/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/product/
+- 项目: `/zh-CN/docs/abilities/slot/navigation/configuration/project/project/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/project/
+- 系统偏好设置: `/zh-CN/docs/abilities/slot/navigation/configuration/system-preference/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/system-preference/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/system-preference/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/system-preference/default/
+- 系统安全: `/zh-CN/docs/abilities/slot/navigation/configuration/system-security/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/system-security/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/system-security/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/system-security/default/
+- 团队配置: `/zh-CN/docs/abilities/slot/navigation/configuration/team-settings/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/team-settings/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/team-settings/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/team-settings/default/
+- 测试管理配置: `/zh-CN/docs/abilities/slot/navigation/configuration/testcase/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/
+- 基础配置: `/zh-CN/docs/abilities/slot/navigation/configuration/testcase/basic/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/basic/
+- 测试计划: `/zh-CN/docs/abilities/slot/navigation/configuration/testcase/test-plan/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/test-plan/
+- 测试报告: `/zh-CN/docs/abilities/slot/navigation/configuration/testcase/test-report/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/test-report/
+- 测试用例: `/zh-CN/docs/abilities/slot/navigation/configuration/testcase/testcase/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/testcase/
+- 知识库管理配置: `/zh-CN/docs/abilities/slot/navigation/configuration/wiki/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/wiki/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/wiki/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/wiki/default/
+- 工时设置: `/zh-CN/docs/abilities/slot/navigation/configuration/worklog/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/worklog/
+- 默认分组: `/zh-CN/docs/abilities/slot/navigation/configuration/worklog/default/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/worklog/default/
+- 工单管理: `/zh-CN/docs/abilities/slot/navigation/desk/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/desk/
+- 我的工作台: `/zh-CN/docs/abilities/slot/navigation/my-work/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/my-work/
+- 组织管理: `/zh-CN/docs/abilities/slot/navigation/organization-settings/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/
+- 账号和成员: `/zh-CN/docs/abilities/slot/navigation/organization-settings/accounts-and-members/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/accounts-and-members/
+- 组织管理: `/zh-CN/docs/abilities/slot/navigation/organization-settings/organization-settings/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/organization-settings/
+- 系统偏好设置: `/zh-CN/docs/abilities/slot/navigation/organization-settings/system-preference/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/system-preference/
+- 系统安全: `/zh-CN/docs/abilities/slot/navigation/organization-settings/system-security/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/system-security/
+- 效能管理: `/zh-CN/docs/abilities/slot/navigation/performance/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/performance/
+- 流水线管理: `/zh-CN/docs/abilities/slot/navigation/pipeline/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/pipeline/
+- 流水线组件: `/zh-CN/docs/abilities/slot/navigation/pipeline/component/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/pipeline/component/
+- 项目集管理: `/zh-CN/docs/abilities/slot/navigation/plan/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/plan/
+- 项目集组件: `/zh-CN/docs/abilities/slot/navigation/plan/component/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/plan/component/
+- 插件管理: `/zh-CN/docs/abilities/slot/navigation/plugin-management/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/plugin-management/
+- 产品管理: `/zh-CN/docs/abilities/slot/navigation/product/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/product/
+- 产品组件: `/zh-CN/docs/abilities/slot/navigation/product/component/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/product/component/
+- 产品设置: `/zh-CN/docs/abilities/slot/navigation/product/component/settings/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/product/component/settings/
+- 项目管理: `/zh-CN/docs/abilities/slot/navigation/project/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/project/
+- 项目组件: `/zh-CN/docs/abilities/slot/navigation/project/component/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/project/component/
+- 设置: `/zh-CN/docs/abilities/slot/navigation/project/component/setting/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/project/component/setting/
+- 测试管理: `/zh-CN/docs/abilities/slot/navigation/testcase/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/
+- 用例库组件: `/zh-CN/docs/abilities/slot/navigation/testcase/library/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/library/
+- 用例库设置: `/zh-CN/docs/abilities/slot/navigation/testcase/library/settings/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/library/settings/
+- 测试计划: `/zh-CN/docs/abilities/slot/navigation/testcase/plan/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/plan/
+- 测试计划组件: `/zh-CN/docs/abilities/slot/navigation/testcase/plan/component/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/plan/component/
+- 测试计划设置: `/zh-CN/docs/abilities/slot/navigation/testcase/plan/component/settings/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/plan/component/settings/
+- 版本管理: `/zh-CN/docs/abilities/slot/navigation/version/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/version/
+- 知识库管理: `/zh-CN/docs/abilities/slot/navigation/wiki/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/wiki/
+- 页面组设置: `/zh-CN/docs/abilities/slot/navigation/wiki/space-settings/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/wiki/space-settings/
+- 资源管理: `/zh-CN/docs/abilities/slot/navigation/worklog/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/worklog/
+
+## overview
+- 插槽: `/zh-CN/docs/abilities/slot/` - https://developer.ones.cn/zh-CN/docs/abilities/slot/

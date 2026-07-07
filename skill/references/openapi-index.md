@@ -1,0 +1,139 @@
+# OpenAPI Index
+
+126 pages under `/zh-CN/docs/abilities/openapi/`.
+
+## api
+- 汇总模式添加工作项预估工时: `/zh-CN/docs/abilities/openapi/api/01-add-estimated-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-add-estimated-time-of-issues/
+- 新增工作项的关注者成员: `/zh-CN/docs/abilities/openapi/api/01-add-issue-watcher/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-add-issue-watcher/
+- 向Copilot提问(或其它请求): `/zh-CN/docs/abilities/openapi/api/01-copilot-ask/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-copilot-ask/
+- 创建任务: `/zh-CN/docs/abilities/openapi/api/01-create-convert-task/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-create-convert-task/
+- 简单模式预估工时: `/zh-CN/docs/abilities/openapi/api/01-estimated-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-estimated-time-of-issues/
+- 获取工作项属性列表: `/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issue-fields/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issue-fields/
+- 获取工作项工作流列表: `/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issue-workflows/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issue-workflows/
+- 获取评论列表: `/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issues-comment/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issues-comment/
+- 获取工作项列表: `/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issues/
+- 获取测试用例库列表: `/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-test-case-libraries/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-test-case-libraries/
+- 获取预估工时列表: `/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-times-estimated-worklog/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-times-estimated-worklog/
+- 获取组织应用授权列表: `/zh-CN/docs/abilities/openapi/api/01-get-app-installed-license-app/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-app-installed-license-app/
+- 获取组织可授权应用列表: `/zh-CN/docs/abilities/openapi/api/01-get-app-license-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-app-license-list/
+- 获取工作项附件列表: `/zh-CN/docs/abilities/openapi/api/01-get-attachment-list-by-issue-id/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-attachment-list-by-issue-id/
+- 获取组织中的团队列表: `/zh-CN/docs/abilities/openapi/api/01-get-organization-teams/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-organization-teams/
+- 获取页面树: `/zh-CN/docs/abilities/openapi/api/01-get-space-page-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-space-page-list/
+- 获取部门列表: `/zh-CN/docs/abilities/openapi/api/01-get-team-department-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-department-list/
+- 获取团队下产品属性列表: `/zh-CN/docs/abilities/openapi/api/01-get-team-product-field-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-product-field-list/
+- 获取团队下项目列表: `/zh-CN/docs/abilities/openapi/api/01-get-team-project-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-project-list/
+- 获取团队下页面组列表: `/zh-CN/docs/abilities/openapi/api/01-get-team-space-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-space-list/
+- 根据关键词获取用户列表: `/zh-CN/docs/abilities/openapi/api/01-get-team-user-search-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-user-search-list/
+- 获取模板列表: `/zh-CN/docs/abilities/openapi/api/01-get-template-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-template-list/
+- 批量获取用户列表: `/zh-CN/docs/abilities/openapi/api/01-get-user-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-user-list/
+- 关联工作项: `/zh-CN/docs/abilities/openapi/api/01-link-issue/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-link-issue/
+- 搜索页面: `/zh-CN/docs/abilities/openapi/api/01-search-page/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-search-page/
+- 单个用户进行应用授权: `/zh-CN/docs/abilities/openapi/api/02-app-grant-user/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-app-grant-user/
+- 新建工作项: `/zh-CN/docs/abilities/openapi/api/02-create-a-new-issue/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-create-a-new-issue/
+- 创建一个新项目: `/zh-CN/docs/abilities/openapi/api/02-create-a-new-project/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-create-a-new-project/
+- 新建测试用例库: `/zh-CN/docs/abilities/openapi/api/02-create-a-new-test-case-library/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-create-a-new-test-case-library/
+- 删除工作项的关注者成员: `/zh-CN/docs/abilities/openapi/api/02-delete-issue-watcher/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-delete-issue-watcher/
+- 执行工作项的工作流: `/zh-CN/docs/abilities/openapi/api/02-execute-workflow-for-issue/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-execute-workflow-for-issue/
+- 获取工作项属性组列表: `/zh-CN/docs/abilities/openapi/api/02-get-a-list-of-issue-field-groups/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-a-list-of-issue-field-groups/
+- 获取任务状态: `/zh-CN/docs/abilities/openapi/api/02-get-convert-task-info/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-convert-task-info/
+- 获取部门成员列表: `/zh-CN/docs/abilities/openapi/api/02-get-department-member-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-department-member-list/
+- 获取页面详情: `/zh-CN/docs/abilities/openapi/api/02-get-page-detail/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-page-detail/
+- 获取页面组详情: `/zh-CN/docs/abilities/openapi/api/02-get-space-detail/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-space-detail/
+- 获取模板详情: `/zh-CN/docs/abilities/openapi/api/02-get-template-detail/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-template-detail/
+- 批量获取用户绑定的第三方信息: `/zh-CN/docs/abilities/openapi/api/02-get-third-party-user-list/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-third-party-user-list/
+- 搜索页面组: `/zh-CN/docs/abilities/openapi/api/02-search-space/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-search-space/
+- 发送评论到工作项: `/zh-CN/docs/abilities/openapi/api/02-send-issue-comment/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-send-issue-comment/
+- 取消关联工作项: `/zh-CN/docs/abilities/openapi/api/02-unlink-issue/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-unlink-issue/
+- 汇总模式修改工作项预估工时: `/zh-CN/docs/abilities/openapi/api/02-update-estimated-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-update-estimated-time-of-issues/
+- 简单模式剩余工时: `/zh-CN/docs/abilities/openapi/api/02-update-remaining-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-update-remaining-time-of-issues/
+- 上传文件到工作项: `/zh-CN/docs/abilities/openapi/api/02-upload-a-file-to-the-issue/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-upload-a-file-to-the-issue/
+- 汇总模式删除工作项预估工时: `/zh-CN/docs/abilities/openapi/api/03-delete-estimated-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-delete-estimated-time-of-issues/
+- 删除评论: `/zh-CN/docs/abilities/openapi/api/03-delete-issue-comment/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-delete-issue-comment/
+- 导出页面: `/zh-CN/docs/abilities/openapi/api/03-export-page/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-export-page/
+- 获取工作项详细信息: `/zh-CN/docs/abilities/openapi/api/03-get-a-issue-details/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-a-issue-details/
+- 获取工作项属性变更记录列表: `/zh-CN/docs/abilities/openapi/api/03-get-a-list-of-issue-field-change-log/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-a-list-of-issue-field-change-log/
+- 简单模式工作项工时列表: `/zh-CN/docs/abilities/openapi/api/03-get-a-list-of-issues-worklog/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-a-list-of-issues-worklog/
+- 获取测试用例库详细信息: `/zh-CN/docs/abilities/openapi/api/03-get-a-test-case-library-details/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-a-test-case-library-details/
+- 下载任务产物: `/zh-CN/docs/abilities/openapi/api/03-get-convert-task-data/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-convert-task-data/
+- 获取项目详情: `/zh-CN/docs/abilities/openapi/api/03-get-project-detail-by-project-id/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-project-detail-by-project-id/
+- 搜索附件: `/zh-CN/docs/abilities/openapi/api/03-search-resource/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-search-resource/
+- 更新工作项附件: `/zh-CN/docs/abilities/openapi/api/03-update-a-issue-attachment/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-update-a-issue-attachment/
+- 简单模式添加工作项工时: `/zh-CN/docs/abilities/openapi/api/04-add-spent-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-add-spent-time-of-issues/
+- 创建页面: `/zh-CN/docs/abilities/openapi/api/04-create-page/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-create-page/
+- 删除工作项附件: `/zh-CN/docs/abilities/openapi/api/04-delete-a-issue-attachment/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-delete-a-issue-attachment/
+- 汇总模式工作项工时列表: `/zh-CN/docs/abilities/openapi/api/04-get-a-list-of-issues-worklog/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-get-a-list-of-issues-worklog/
+- 更新工作项: `/zh-CN/docs/abilities/openapi/api/04-update-a-issue/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-update-a-issue/
+- 更新测试用例库: `/zh-CN/docs/abilities/openapi/api/04-update-a-test-case-library/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-update-a-test-case-library/
+- 修改评论信息: `/zh-CN/docs/abilities/openapi/api/04-update-issue-comment/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-update-issue-comment/
+- 更新项目: `/zh-CN/docs/abilities/openapi/api/04-update-project-by-project-id/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-update-project-by-project-id/
+- 汇总模式添加工作项工时: `/zh-CN/docs/abilities/openapi/api/05-add-spent-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-add-spent-time-of-issues/
+- 删除工作项: `/zh-CN/docs/abilities/openapi/api/05-delete-a-issue/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-delete-a-issue/
+- 删除项目: `/zh-CN/docs/abilities/openapi/api/05-delete-a-project/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-delete-a-project/
+- 删除测试用例库: `/zh-CN/docs/abilities/openapi/api/05-delete-a-test-case-library/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-delete-a-test-case-library/
+- 锁定页面: `/zh-CN/docs/abilities/openapi/api/05-lock-page/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-lock-page/
+- 简单模式修改工作项工时: `/zh-CN/docs/abilities/openapi/api/05-update-spent-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-update-spent-time-of-issues/
+- 批量删除工作项: `/zh-CN/docs/abilities/openapi/api/06-batch-delete-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/06-batch-delete-issues/
+- 简单模式删除工作项工时: `/zh-CN/docs/abilities/openapi/api/06-delete-spent-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/06-delete-spent-time-of-issues/
+- 获取页面历史版本: `/zh-CN/docs/abilities/openapi/api/06-get-page-versions/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/06-get-page-versions/
+- 汇总模式修改工作项工时: `/zh-CN/docs/abilities/openapi/api/06-update-spent-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/06-update-spent-time-of-issues/
+- 汇总模式删除工作项工时: `/zh-CN/docs/abilities/openapi/api/07-delete-spent-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/07-delete-spent-time-of-issues/
+- 简单模式工作项工时详情: `/zh-CN/docs/abilities/openapi/api/07-get-spent-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/07-get-spent-time-of-issues/
+- 上传页面资源: `/zh-CN/docs/abilities/openapi/api/07-upload-page-resource/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/07-upload-page-resource/
+- 汇总模式工作项工时详情: `/zh-CN/docs/abilities/openapi/api/08-get-spent-time-of-issues/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/08-get-spent-time-of-issues/
+- 上传页面附件: `/zh-CN/docs/abilities/openapi/api/08-upload-page-attachment/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/08-upload-page-attachment/
+- 创建页面卡片: `/zh-CN/docs/abilities/openapi/api/09-create-page-card/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/09-create-page-card/
+- 更新页面: `/zh-CN/docs/abilities/openapi/api/10-update-page/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/10-update-page/
+- App: `/zh-CN/docs/abilities/openapi/api/app/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/app/
+- 申请授权码: `/zh-CN/docs/abilities/openapi/api/apply-for-authorization-code/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/apply-for-authorization-code/
+- 申请或者刷新访问令牌: `/zh-CN/docs/abilities/openapi/api/apply-for-or-refresh-access-token/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/apply-for-or-refresh-access-token/
+- Auth: `/zh-CN/docs/abilities/openapi/api/auth/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/auth/
+- Convert: `/zh-CN/docs/abilities/openapi/api/convert/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/convert/
+- Copilot: `/zh-CN/docs/abilities/openapi/api/copilot/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/copilot/
+- Department: `/zh-CN/docs/abilities/openapi/api/department/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/department/
+- 执行ONESQL查询: `/zh-CN/docs/abilities/openapi/api/execute-onesql/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/execute-onesql/
+- FieldOptions: `/zh-CN/docs/abilities/openapi/api/fieldoptions/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/fieldoptions/
+- 获取工作项状态列表: `/zh-CN/docs/abilities/openapi/api/get-a-list-of-issue-status/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-a-list-of-issue-status/
+- 获取工作项类型列表: `/zh-CN/docs/abilities/openapi/api/get-a-list-of-issue-types/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-a-list-of-issue-types/
+- 获取访问令牌详情: `/zh-CN/docs/abilities/openapi/api/get-access-token-details/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-access-token-details/
+- 获取属性选项: `/zh-CN/docs/abilities/openapi/api/get-field-options/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-field-options/
+- 获取插件生成的选项: `/zh-CN/docs/abilities/openapi/api/get-field-plugin-options/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-field-plugin-options/
+- 获取系统端点列表: `/zh-CN/docs/abilities/openapi/api/get-system-endpoints/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-system-endpoints/
+- Issue Attachment: `/zh-CN/docs/abilities/openapi/api/issue-attachment/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-attachment/
+- Issue Comment: `/zh-CN/docs/abilities/openapi/api/issue-comment/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-comment/
+- Issue Field: `/zh-CN/docs/abilities/openapi/api/issue-field/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-field/
+- Issue Link: `/zh-CN/docs/abilities/openapi/api/issue-link/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-link/
+- Issue Status: `/zh-CN/docs/abilities/openapi/api/issue-status/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-status/
+- Issue Type: `/zh-CN/docs/abilities/openapi/api/issue-type/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-type/
+- Issue Watcher: `/zh-CN/docs/abilities/openapi/api/issue-watcher/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-watcher/
+- Issue Workflow: `/zh-CN/docs/abilities/openapi/api/issue-workflow/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-workflow/
+- Issue Worklog(Simple Mode): `/zh-CN/docs/abilities/openapi/api/issue-worklog-simple-mode/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-worklog-simple-mode/
+- Issue Worklog(Summary Mode): `/zh-CN/docs/abilities/openapi/api/issue-worklog-summary-mode/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-worklog-summary-mode/
+- Issue: `/zh-CN/docs/abilities/openapi/api/issue/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue/
+- License: `/zh-CN/docs/abilities/openapi/api/license/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/license/
+- ONESQL: `/zh-CN/docs/abilities/openapi/api/onesql/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/onesql/
+- Organization Teams: `/zh-CN/docs/abilities/openapi/api/organization-teams/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/organization-teams/
+- Page: `/zh-CN/docs/abilities/openapi/api/page/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/page/
+- Product Field: `/zh-CN/docs/abilities/openapi/api/product-field/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/product-field/
+- Project: `/zh-CN/docs/abilities/openapi/api/project/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/project/
+- 查询工作项变更日志: `/zh-CN/docs/abilities/openapi/api/query-issue-change-records/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/query-issue-change-records/
+- 通过组织和用户UUID获取AuthUserUUID: `/zh-CN/docs/abilities/openapi/api/retrieve-auth-user-uuid/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/retrieve-auth-user-uuid/
+- 注销访问令牌: `/zh-CN/docs/abilities/openapi/api/revoke-access-token/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/revoke-access-token/
+- Search: `/zh-CN/docs/abilities/openapi/api/search/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/search/
+- Space: `/zh-CN/docs/abilities/openapi/api/space/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/space/
+- System: `/zh-CN/docs/abilities/openapi/api/system/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/system/
+- Testcase Library: `/zh-CN/docs/abilities/openapi/api/testcase-library/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/testcase-library/
+- User: `/zh-CN/docs/abilities/openapi/api/user/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/user/
+- Wiki Template: `/zh-CN/docs/abilities/openapi/api/wiki-template/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/wiki-template/
+- Worklog: `/zh-CN/docs/abilities/openapi/api/worklog/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/worklog/
+
+## authorization
+- 认证授权: `/zh-CN/docs/abilities/openapi/authorization/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/authorization/
+
+## overview
+- 介绍: `/zh-CN/docs/abilities/openapi/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/
+
+## scope
+- 授权范围: `/zh-CN/docs/abilities/openapi/scope/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/scope/
+
+## status-code
+- 状态码: `/zh-CN/docs/abilities/openapi/status-code/` - https://developer.ones.cn/zh-CN/docs/abilities/openapi/status-code/

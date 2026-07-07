@@ -1,0 +1,418 @@
+# ONES Open Platform 1.0 Docs Index
+
+Generated from 393 valid docs pages crawled from official ONES docs.
+
+Use this index to find the exact official page, then inspect the specific page or refresh online if precision matters.
+
+## zh-CN/docs/abilities/about
+- 能力文档: https://developer.ones.cn/zh-CN/docs/abilities/about/
+
+## zh-CN/docs/abilities/basic
+- 基础能力: https://developer.ones.cn/zh-CN/docs/abilities/basic/
+- 托管独立应用: https://developer.ones.cn/zh-CN/docs/abilities/basic/Independent-hosting-service/
+- 发现服务: https://developer.ones.cn/zh-CN/docs/abilities/basic/Independent-hosting-service/apis/independent-service/
+- 场景：使用外部存储: https://developer.ones.cn/zh-CN/docs/abilities/basic/Independent-hosting-service/external-storage/
+- 获取插件能力配置: https://developer.ones.cn/zh-CN/docs/abilities/basic/ability-config/
+- 侧边栏菜单: https://developer.ones.cn/zh-CN/docs/abilities/basic/app-menu/
+- 审计日志: https://developer.ones.cn/zh-CN/docs/abilities/basic/auditlog/
+- 插件自定义配置: https://developer.ones.cn/zh-CN/docs/abilities/basic/custom-config/
+- 自定义权限点: https://developer.ones.cn/zh-CN/docs/abilities/basic/custom-permission/
+- 场景：支持权限上下文的自定义迭代组件: https://developer.ones.cn/zh-CN/docs/abilities/basic/custom-permission/permission-with-context/
+- 场景：系统顶栏右侧组件: https://developer.ones.cn/zh-CN/docs/abilities/basic/custom-permission/system-sider-permission/
+- 功能扩展插件 SDK: https://developer.ones.cn/zh-CN/docs/abilities/basic/extension-sdk/
+- 全屏展示: https://developer.ones.cn/zh-CN/docs/abilities/basic/full-screen/
+- ONES 通知: https://developer.ones.cn/zh-CN/docs/abilities/basic/notice/
+- 邮件拦截: https://developer.ones.cn/zh-CN/docs/abilities/basic/notice/email/
+- 发送外部通知: https://developer.ones.cn/zh-CN/docs/abilities/basic/notice/notifications/
+- 短信接收通知信息: https://developer.ones.cn/zh-CN/docs/abilities/basic/notice/send-short-message/
+- ONES 接口: https://developer.ones.cn/zh-CN/docs/abilities/basic/ones-api/
+- ONES 接口访问: https://developer.ones.cn/zh-CN/docs/abilities/basic/ones-api/access/
+- 🔒 ONES 接口前置拦截: https://developer.ones.cn/zh-CN/docs/abilities/basic/ones-api/internal-Intercept/
+- 🔒 ONES 接口劫持: https://developer.ones.cn/zh-CN/docs/abilities/basic/ones-api/internal-interception/
+- 🔒 ONES 接口后置订阅: https://developer.ones.cn/zh-CN/docs/abilities/basic/ones-api/internal-subscribe/
+- Mutation 事件劫持: https://developer.ones.cn/zh-CN/docs/abilities/basic/ones-api/item-mutation/
+- ONES 接口注册: https://developer.ones.cn/zh-CN/docs/abilities/basic/ones-api/registration/
+- 插件调用OpenAPI: https://developer.ones.cn/zh-CN/docs/abilities/basic/ones-open-api/
+- 插件日志: https://developer.ones.cn/zh-CN/docs/abilities/basic/openAbility-pluginLog/
+- 进度管理器: https://developer.ones.cn/zh-CN/docs/abilities/basic/progress-manager/
+- Sdk 错误处理: https://developer.ones.cn/zh-CN/docs/abilities/basic/sdk-error-handling/
+- 🔒 数据库: https://developer.ones.cn/zh-CN/docs/abilities/basic/storage/database/
+- 🔒 下载文件: https://developer.ones.cn/zh-CN/docs/abilities/basic/storage/downloadFile/
+- 实体存储 SDK: https://developer.ones.cn/zh-CN/docs/abilities/basic/storage/entity/
+- 对象存储 SDK: https://developer.ones.cn/zh-CN/docs/abilities/basic/storage/object/
+- 🔒 插件文件操作: https://developer.ones.cn/zh-CN/docs/abilities/basic/storage/plugin-fileOP/
+- 🔒 上传文件: https://developer.ones.cn/zh-CN/docs/abilities/basic/storage/uploadFile/
+- 超级用户: https://developer.ones.cn/zh-CN/docs/abilities/basic/super-admin/
+- 定时器: https://developer.ones.cn/zh-CN/docs/abilities/basic/timer/
+
+## zh-CN/docs/abilities/business
+- 业务能力: https://developer.ones.cn/zh-CN/docs/abilities/business/
+- Account: https://developer.ones.cn/zh-CN/docs/abilities/business/account/
+- 对接三方系统: https://developer.ones.cn/zh-CN/docs/abilities/business/account/synchronize-with-third-party-system/
+- ONES 对接钉钉系统: https://developer.ones.cn/zh-CN/docs/abilities/business/account/synchronize-with-third-party-system/sample-synchronize-with-third-party-system1/
+- DevOps: https://developer.ones.cn/zh-CN/docs/abilities/business/devops/
+- 集成代码仓: https://developer.ones.cn/zh-CN/docs/abilities/business/devops/custom-code-repository/
+- 场景：集成指定版本私有 Gitlab 代码仓: https://developer.ones.cn/zh-CN/docs/abilities/business/devops/custom-code-repository/custom-code-repository-private-gitlab/
+- Project: https://developer.ones.cn/zh-CN/docs/abilities/business/project/
+- 仪表盘卡片: https://developer.ones.cn/zh-CN/docs/abilities/business/project/custom-card/
+- 自定义迭代规模: https://developer.ones.cn/zh-CN/docs/abilities/business/project/custom-sprint-capacity/
+- 自定义工作项属性: https://developer.ones.cn/zh-CN/docs/abilities/business/project/field/
+- 浮点数属性: https://developer.ones.cn/zh-CN/docs/abilities/business/project/field/script-field-float/
+- 场景： 自动统计工作项某一类关联关系的数量: https://developer.ones.cn/zh-CN/docs/abilities/business/project/field/script-field-float/sample-script-field-float/
+- 单选/多选菜单属性: https://developer.ones.cn/zh-CN/docs/abilities/business/project/field/script-field-selection/
+- 场景： 位置信息属性: https://developer.ones.cn/zh-CN/docs/abilities/business/project/field/script-field-selection/sample-script-field-selection/
+- 修改脚本属性: https://developer.ones.cn/zh-CN/docs/abilities/business/project/field/update-script-field/
+- 拦截 item 行为: https://developer.ones.cn/zh-CN/docs/abilities/business/project/item-handler/
+- 工作项详情表单自定义 Tab: https://developer.ones.cn/zh-CN/docs/abilities/business/project/layout-custom-issue-tab/
+- 工作项详情页操作按钮: https://developer.ones.cn/zh-CN/docs/abilities/business/project/layout-custom-quick-action/
+- 场景：推送关键信息到微信公众号: https://developer.ones.cn/zh-CN/docs/abilities/business/project/layout-custom-quick-action/layout-custom-quick-action-example1/
+- 自定义项目组件: https://developer.ones.cn/zh-CN/docs/abilities/business/project/project-custom-component/
+- 场景：项目内迭代工时统计: https://developer.ones.cn/zh-CN/docs/abilities/business/project/project-custom-component/sample-project-custom-component1/
+- 拦截工作项属性修改: https://developer.ones.cn/zh-CN/docs/abilities/business/project/task-event-handler/
+- 第三方数据导入: https://developer.ones.cn/zh-CN/docs/abilities/business/project/third-import/
+- 上传工作项附件: https://developer.ones.cn/zh-CN/docs/abilities/business/project/upload-to-issue/
+- 自定义工作项成员属性可选范围: https://developer.ones.cn/zh-CN/docs/abilities/business/project/user-list-filter/
+- TestCase: https://developer.ones.cn/zh-CN/docs/abilities/business/testcase/
+- 自定义测试报告组件: https://developer.ones.cn/zh-CN/docs/abilities/business/testcase/testcase-report-component/
+- 页面节点类型: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/page-type/
+- 编辑器模块: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/page-type/page-type-module/
+- 编辑器服务: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/page-type/page-type-service/
+- Wiki 协同编辑器: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/
+- 文档数据结构: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/doc-json/
+- 代码块: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/doc-json/block-code/
+- 列表块: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/doc-json/block-list/
+- 图片、音频、视频块: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/doc-json/block-multimedia/
+- 表格块: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/doc-json/block-table/
+- 纯文本块: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/doc-json/block-text/
+- Block ID 规则: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/doc-json/block-uuid/
+- 宏: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/wiki-collaborative-page/
+- 简易宏: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/wiki-macro/
+- 划词菜单: https://developer.ones.cn/zh-CN/docs/abilities/business/wiki/wiz-editor/wiki-selection-action/
+
+## zh-CN/docs/abilities/events
+- 事件: https://developer.ones.cn/zh-CN/docs/abilities/events/
+- 项目: https://developer.ones.cn/zh-CN/docs/abilities/events/project/
+- 工作项: https://developer.ones.cn/zh-CN/docs/abilities/events/project/issue/
+- 创建工作项: https://developer.ones.cn/zh-CN/docs/abilities/events/project/issue/issue-created/
+- 变更工作项状态: https://developer.ones.cn/zh-CN/docs/abilities/events/project/issue/issue-status-changed/
+- 更新工作项: https://developer.ones.cn/zh-CN/docs/abilities/events/project/issue/issue-updated/
+- 项目计划: https://developer.ones.cn/zh-CN/docs/abilities/events/project/ppm/
+- 里程碑: https://developer.ones.cn/zh-CN/docs/abilities/events/project/ppm/milestone/
+- 创建里程碑: https://developer.ones.cn/zh-CN/docs/abilities/events/project/ppm/milestone/milestone-created/
+- 删除里程碑: https://developer.ones.cn/zh-CN/docs/abilities/events/project/ppm/milestone/milestone-deleted/
+- 更新里程碑: https://developer.ones.cn/zh-CN/docs/abilities/events/project/ppm/milestone/milestone-updated/
+- 项目属性: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project-field/
+- 添加项目属性: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project-field/project-field-added/
+- 移除项目属性: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project-field/project-field-removed/
+- 项目成员: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project-member/
+- 新增项目成员: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project-member/member-added/
+- 删除项目成员: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project-member/member-deleted/
+- 项目角色: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project-role/
+- 新增项目角色: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project-role/role-added/
+- 删除项目角色: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project-role/role-deleted/
+- 项目: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project/
+- 创建项目: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project/project-created/
+- 更新项目: https://developer.ones.cn/zh-CN/docs/abilities/events/project/project/project-updated/
+- 迭代属性: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint-field/
+- 创建迭代属性: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint-field/sprint-field-created/
+- 删除迭代属性: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint-field/sprint-field-deleted/
+- 更新迭代属性: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint-field/sprint-field-updated/
+- 迭代阶段: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint-stage/
+- 创建迭代阶段: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint-stage/sprint-stage-created/
+- 删除迭代阶段: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint-stage/sprint-stage-deleted/
+- 更新迭代阶段: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint-stage/sprint-stage-updated/
+- 迭代: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint/
+- 创建迭代: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint/sprint-created/
+- 删除迭代: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint/sprint-deleted/
+- 变更迭代阶段: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint/sprint-stage-changed/
+- 更新迭代阶段: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint/sprint-stage-updated/
+- 更新迭代: https://developer.ones.cn/zh-CN/docs/abilities/events/project/sprint/sprint-updated/
+- 配置中心: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/
+- 部门: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/department/
+- 创建或更新部门: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/department/department-created-or-updated/
+- 删除部门: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/department/department-deleted/
+- 成员部门关系变更: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/department/user-department-membership/
+- 工作项属性: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/issue-field/
+- 新建工作项属性: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/issue-field/issue-field-created/
+- 删除工作项属性: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/issue-field/issue-field-deleted/
+- 更新工作项属性: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/issue-field/issue-field-updated/
+- 工作项视图: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/issue-layout/
+- 更新工作项视图: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/issue-layout/issue-layout-updated/
+- 项目属性: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/project-field/
+- 新建项目属性: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/project-field/project-field-created/
+- 删除项目属性: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/project-field/project-field-deleted/
+- 更新项目属性: https://developer.ones.cn/zh-CN/docs/abilities/events/setting/project-field/project-field-updated/
+- Wiki: https://developer.ones.cn/zh-CN/docs/abilities/events/wiki/
+- Wiki 页面: https://developer.ones.cn/zh-CN/docs/abilities/events/wiki/page/
+- 变更 Wiki 页面: https://developer.ones.cn/zh-CN/docs/abilities/events/wiki/page/page-common/
+
+## zh-CN/docs/abilities/extension
+- 功能扩展: https://developer.ones.cn/zh-CN/docs/abilities/extension/
+- 表单自定义控件: https://developer.ones.cn/zh-CN/docs/abilities/extension/form-control/
+- 工时拦截: https://developer.ones.cn/zh-CN/docs/abilities/extension/manhour-validator/
+- 新增 MFA 验证: https://developer.ones.cn/zh-CN/docs/abilities/extension/two-factor-authenticator/
+
+## zh-CN/docs/abilities/middlewares
+- 流程中间件: https://developer.ones.cn/zh-CN/docs/abilities/middlewares/
+- 后端: https://developer.ones.cn/zh-CN/docs/abilities/middlewares/backend/
+- 前端: https://developer.ones.cn/zh-CN/docs/abilities/middlewares/frontend/
+- Actions: https://developer.ones.cn/zh-CN/docs/abilities/middlewares/frontend/actions/
+
+## zh-CN/docs/abilities/openapi
+- 介绍: https://developer.ones.cn/zh-CN/docs/abilities/openapi/
+- 汇总模式添加工作项预估工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-add-estimated-time-of-issues/
+- 新增工作项的关注者成员: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-add-issue-watcher/
+- 向Copilot提问(或其它请求): https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-copilot-ask/
+- 创建任务: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-create-convert-task/
+- 简单模式预估工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-estimated-time-of-issues/
+- 获取工作项属性列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issue-fields/
+- 获取工作项工作流列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issue-workflows/
+- 获取评论列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issues-comment/
+- 获取工作项列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-issues/
+- 获取测试用例库列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-test-case-libraries/
+- 获取预估工时列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-a-list-of-times-estimated-worklog/
+- 获取组织应用授权列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-app-installed-license-app/
+- 获取组织可授权应用列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-app-license-list/
+- 获取工作项附件列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-attachment-list-by-issue-id/
+- 获取组织中的团队列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-organization-teams/
+- 获取页面树: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-space-page-list/
+- 获取部门列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-department-list/
+- 获取团队下产品属性列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-product-field-list/
+- 获取团队下项目列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-project-list/
+- 获取团队下页面组列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-space-list/
+- 根据关键词获取用户列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-team-user-search-list/
+- 获取模板列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-template-list/
+- 批量获取用户列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-get-user-list/
+- 关联工作项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-link-issue/
+- 搜索页面: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/01-search-page/
+- 单个用户进行应用授权: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-app-grant-user/
+- 新建工作项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-create-a-new-issue/
+- 创建一个新项目: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-create-a-new-project/
+- 新建测试用例库: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-create-a-new-test-case-library/
+- 删除工作项的关注者成员: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-delete-issue-watcher/
+- 执行工作项的工作流: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-execute-workflow-for-issue/
+- 获取工作项属性组列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-a-list-of-issue-field-groups/
+- 获取任务状态: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-convert-task-info/
+- 获取部门成员列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-department-member-list/
+- 获取页面详情: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-page-detail/
+- 获取页面组详情: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-space-detail/
+- 获取模板详情: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-template-detail/
+- 批量获取用户绑定的第三方信息: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-get-third-party-user-list/
+- 搜索页面组: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-search-space/
+- 发送评论到工作项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-send-issue-comment/
+- 取消关联工作项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-unlink-issue/
+- 汇总模式修改工作项预估工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-update-estimated-time-of-issues/
+- 简单模式剩余工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-update-remaining-time-of-issues/
+- 上传文件到工作项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/02-upload-a-file-to-the-issue/
+- 汇总模式删除工作项预估工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-delete-estimated-time-of-issues/
+- 删除评论: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-delete-issue-comment/
+- 导出页面: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-export-page/
+- 获取工作项详细信息: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-a-issue-details/
+- 获取工作项属性变更记录列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-a-list-of-issue-field-change-log/
+- 简单模式工作项工时列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-a-list-of-issues-worklog/
+- 获取测试用例库详细信息: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-a-test-case-library-details/
+- 下载任务产物: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-convert-task-data/
+- 获取项目详情: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-get-project-detail-by-project-id/
+- 搜索附件: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-search-resource/
+- 更新工作项附件: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/03-update-a-issue-attachment/
+- 简单模式添加工作项工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-add-spent-time-of-issues/
+- 创建页面: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-create-page/
+- 删除工作项附件: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-delete-a-issue-attachment/
+- 汇总模式工作项工时列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-get-a-list-of-issues-worklog/
+- 更新工作项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-update-a-issue/
+- 更新测试用例库: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-update-a-test-case-library/
+- 修改评论信息: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-update-issue-comment/
+- 更新项目: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/04-update-project-by-project-id/
+- 汇总模式添加工作项工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-add-spent-time-of-issues/
+- 删除工作项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-delete-a-issue/
+- 删除项目: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-delete-a-project/
+- 删除测试用例库: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-delete-a-test-case-library/
+- 锁定页面: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-lock-page/
+- 简单模式修改工作项工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/05-update-spent-time-of-issues/
+- 批量删除工作项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/06-batch-delete-issues/
+- 简单模式删除工作项工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/06-delete-spent-time-of-issues/
+- 获取页面历史版本: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/06-get-page-versions/
+- 汇总模式修改工作项工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/06-update-spent-time-of-issues/
+- 汇总模式删除工作项工时: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/07-delete-spent-time-of-issues/
+- 简单模式工作项工时详情: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/07-get-spent-time-of-issues/
+- 上传页面资源: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/07-upload-page-resource/
+- 汇总模式工作项工时详情: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/08-get-spent-time-of-issues/
+- 上传页面附件: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/08-upload-page-attachment/
+- 创建页面卡片: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/09-create-page-card/
+- 更新页面: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/10-update-page/
+- App: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/app/
+- 申请授权码: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/apply-for-authorization-code/
+- 申请或者刷新访问令牌: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/apply-for-or-refresh-access-token/
+- Auth: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/auth/
+- Convert: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/convert/
+- Copilot: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/copilot/
+- Department: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/department/
+- 执行ONESQL查询: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/execute-onesql/
+- FieldOptions: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/fieldoptions/
+- 获取工作项状态列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-a-list-of-issue-status/
+- 获取工作项类型列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-a-list-of-issue-types/
+- 获取访问令牌详情: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-access-token-details/
+- 获取属性选项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-field-options/
+- 获取插件生成的选项: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-field-plugin-options/
+- 获取系统端点列表: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/get-system-endpoints/
+- Issue Attachment: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-attachment/
+- Issue Comment: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-comment/
+- Issue Field: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-field/
+- Issue Link: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-link/
+- Issue Status: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-status/
+- Issue Type: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-type/
+- Issue Watcher: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-watcher/
+- Issue Workflow: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-workflow/
+- Issue Worklog(Simple Mode): https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-worklog-simple-mode/
+- Issue Worklog(Summary Mode): https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue-worklog-summary-mode/
+- Issue: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/issue/
+- License: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/license/
+- ONESQL: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/onesql/
+- Organization Teams: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/organization-teams/
+- Page: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/page/
+- Product Field: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/product-field/
+- Project: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/project/
+- 查询工作项变更日志: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/query-issue-change-records/
+- 通过组织和用户UUID获取AuthUserUUID: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/retrieve-auth-user-uuid/
+- 注销访问令牌: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/revoke-access-token/
+- Search: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/search/
+- Space: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/space/
+- System: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/system/
+- Testcase Library: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/testcase-library/
+- User: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/user/
+- Wiki Template: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/wiki-template/
+- Worklog: https://developer.ones.cn/zh-CN/docs/abilities/openapi/api/worklog/
+- 认证授权: https://developer.ones.cn/zh-CN/docs/abilities/openapi/authorization/
+- 授权范围: https://developer.ones.cn/zh-CN/docs/abilities/openapi/scope/
+- 状态码: https://developer.ones.cn/zh-CN/docs/abilities/openapi/status-code/
+
+## zh-CN/docs/abilities/slot
+- 插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/
+- 全局插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/
+- 顶栏公告插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/banner/
+- 空白页插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/blank/
+- 全局错误码插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/error-code/
+- 全局弹窗插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/global-modal-upload/
+- 系统顶栏操作按钮插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/layout-header-action/
+- 系统侧边栏插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/layout-sider/
+- 进度管理器插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/progress-detail/
+- Trigger 插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/trigger/
+- 触发列表: https://developer.ones.cn/zh-CN/docs/abilities/slot/global/trigger/list/
+- 模块插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/
+- 工单门户: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/desk-home/
+- 登录: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/login/
+- 我的工作台: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/my-work/
+- 仪表盘: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/my-work/dashboards/
+- 自定义卡片: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/my-work/dashboards/custom-card/
+- 筛选器: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/my-work/filters/
+- ONES Performance: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/performance/
+- 仪表盘详情: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/performance/dashboard-detail/
+- ONES Project: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/
+- 工作项详情: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/issue/
+- 成员: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/member/
+- 概览: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/overview/
+- 自定义卡片: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/overview/custom-card/
+- 项目计划: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/project/plan/
+- ONES TestCase: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/
+- 导入用例: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/library-import-case/
+- 用例: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/library-test-cases/
+- 测试计划: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/plan/
+- 需求跟踪: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/plan/component/demand/
+- 测试报告: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/testcase/report/
+- ONES Wiki: https://developer.ones.cn/zh-CN/docs/abilities/slot/module/wiki/
+- 导航系统插槽: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/
+- 个人中心: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/account/
+- 仪表盘: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/account/dashboard/
+- 个人信息: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/account/personal/
+- 侧边栏菜单: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/app/
+- 配置中心: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/
+- 账号与成员: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/account/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/account/default/
+- 流程自动化配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/automation/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/automation/default/
+- 代码集成配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/code-integration/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/code-integration/default/
+- 代码仓库关联: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/code-integration/default/code-repository/
+- 迁移数据: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/import-data/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/import-data/default/
+- 效能管理配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/performance/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/performance/default/
+- 流水线集成配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/pipeline/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/pipeline/default/
+- 项目集管理配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/plan/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/plan/default/
+- 项目管理配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/
+- 全局配置方案: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/global-configuration/
+- 工作项: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/issue/
+- 权限: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/permission/
+- 产品: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/product/
+- 项目: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/project/project/
+- 系统偏好设置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/system-preference/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/system-preference/default/
+- 系统安全: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/system-security/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/system-security/default/
+- 团队配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/team-settings/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/team-settings/default/
+- 测试管理配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/
+- 基础配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/basic/
+- 测试计划: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/test-plan/
+- 测试报告: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/test-report/
+- 测试用例: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/testcase/testcase/
+- 知识库管理配置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/wiki/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/wiki/default/
+- 工时设置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/worklog/
+- 默认分组: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/configuration/worklog/default/
+- 工单管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/desk/
+- 我的工作台: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/my-work/
+- 组织管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/
+- 账号和成员: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/accounts-and-members/
+- 组织管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/organization-settings/
+- 系统偏好设置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/system-preference/
+- 系统安全: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/organization-settings/system-security/
+- 效能管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/performance/
+- 流水线管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/pipeline/
+- 流水线组件: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/pipeline/component/
+- 项目集管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/plan/
+- 项目集组件: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/plan/component/
+- 插件管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/plugin-management/
+- 产品管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/product/
+- 产品组件: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/product/component/
+- 产品设置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/product/component/settings/
+- 项目管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/project/
+- 项目组件: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/project/component/
+- 设置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/project/component/setting/
+- 测试管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/
+- 用例库组件: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/library/
+- 用例库设置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/library/settings/
+- 测试计划: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/plan/
+- 测试计划组件: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/plan/component/
+- 测试计划设置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/testcase/plan/component/settings/
+- 版本管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/version/
+- 知识库管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/wiki/
+- 页面组设置: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/wiki/space-settings/
+- 资源管理: https://developer.ones.cn/zh-CN/docs/abilities/slot/navigation/worklog/
+
+## zh-CN/docs/guide/advanced
+- 进阶指南: https://developer.ones.cn/zh-CN/docs/guide/advanced/
+- 添加能力: https://developer.ones.cn/zh-CN/docs/guide/advanced/add-abilities/
+- 添加插槽: https://developer.ones.cn/zh-CN/docs/guide/advanced/add-slot/
+- 数据获取: https://developer.ones.cn/zh-CN/docs/guide/advanced/data-acquisition/
+- 断点调试: https://developer.ones.cn/zh-CN/docs/guide/advanced/debugger/
+- 持续集成: https://developer.ones.cn/zh-CN/docs/guide/advanced/deploy/
+- 事件通信: https://developer.ones.cn/zh-CN/docs/guide/advanced/event-communication/
+- 接口请求: https://developer.ones.cn/zh-CN/docs/guide/advanced/interface-request/
+- 生命周期: https://developer.ones.cn/zh-CN/docs/guide/advanced/lifecycle/
+- 国际化: https://developer.ones.cn/zh-CN/docs/guide/advanced/multilingual/
+- 授权策略: https://developer.ones.cn/zh-CN/docs/guide/advanced/policy/
+- 运行时环境: https://developer.ones.cn/zh-CN/docs/guide/advanced/runtime-environment/
+- 存储能力: https://developer.ones.cn/zh-CN/docs/guide/advanced/storage/
+- 插件类型: https://developer.ones.cn/zh-CN/docs/guide/advanced/type/
+
+## zh-CN/docs/guide/getting-started
+- 概述: https://developer.ones.cn/zh-CN/docs/guide/getting-started/
+- 插件创建: https://developer.ones.cn/zh-CN/docs/guide/getting-started/create/
+- 开发插件: https://developer.ones.cn/zh-CN/docs/guide/getting-started/development/
+- 开发环境安装: https://developer.ones.cn/zh-CN/docs/guide/getting-started/install/
+- 插件打包: https://developer.ones.cn/zh-CN/docs/guide/getting-started/package/
+- 目录结构: https://developer.ones.cn/zh-CN/docs/guide/getting-started/structure/
+- 插件升级: https://developer.ones.cn/zh-CN/docs/guide/getting-started/upgrade/

@@ -1,0 +1,7 @@
+interface:
+  display_name: "ONES Plugin 1.0"
+  short_description: "Build ONES Open Platform 1.0 plugins"
+  default_prompt: "Use $dev-ones-plugin-1 to evaluate and build an ONES Open Platform 1.0 plugin."
+
+policy:
+  allow_implicit_invocation: true
